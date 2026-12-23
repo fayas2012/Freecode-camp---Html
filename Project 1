@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Classic Pancakes</title>
+  </head>
+  <body>
+    <h1>Classic Pancakes</h1>
+    <p>Fluffy, golden, and easy-to-make pancakes perfect for a quick weekend breakfast.</p>
+
+    <h2>Ingredients</h2>
+    <ul>
+      <li>1 cup all-purpose flour</li>
+      <li>2 tablespoons sugar</li>
+      <li>1 cup milk</li>
+      <li>1 large egg</li>
+      <li>2 tablespoons melted butter</li>
+    </ul>
+
+    <h2>Instructions</h2>
+    <ol>
+      <li>Whisk the flour, sugar, and baking powder together in a bowl.</li>
+      <li>Mix the milk, egg, and melted butter in a separate bowl, then combine with the dry ingredients.</li>
+      <li>Pour a scoop of batter onto a greased, preheated skillet over medium heat.</li>
+      <li>Cook until bubbles form on the surface, then flip and cook until golden brown.</li>
+    </ol>
+
+    <img 
+      src="https://cdn.freecodecamp.org/curriculum/labs/recipe.jpg" 
+      alt="A delicious plated meal ready to serve" 
+    />
+  </body>
+</html>
